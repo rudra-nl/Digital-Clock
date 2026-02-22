@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIGITAL CLOCK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="location">
+        <h4>Select Your location: </h4>
+        <select name="location" id="location" autocomplete="off" >
+            <option value="Asia/Kolkata">KOLKATA</option>
+            <option value="Asia/Singapore">SINGAPORE</option>
+            <option value="Asia/Shanghai">BEIJING</option>
+            <option value="Asia/Kuala_Lumpur">KUALA LUMPUR</option>
+            <option value="Asia/Jakarta">JAKARTA</opt>
+            <option value="America/New_York">NEW YORK</option>
+            <option value="Europe/London">LONDON</option>
+            <option value="Europe/Berlin">BERLIN</option>
+        </select>
+        <button onclick="getlocation()">Show Time</button>
+    </div>
+    <div class="timezone">
+        <h5>Time Zone is : Asia/Kolkata</h5>
+    </div>
+    <div class="clock">
+        <div class="digits" id="hour">14</div>
+        <div class="colon">:</div>
+        <div class="digits" id="minutes">23</div>
+        <div class="colon">:</div>
+        <div class="digits" id="seconds">35</div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
